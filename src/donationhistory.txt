@@ -1,0 +1,12 @@
+user_123,2023-01-15,O+,450,City Blood Center,Atlanta,COMPLETED
+user_123,2023-04-15,O+,450,Downtown Clinic,Decatur,COMPLETED
+user_123,2023-07-15,O+,450,LifeCare Hospital,Columbus,COMPLETED
+user_123,2023-10-15,O+,450,Red Cross Center,Macon,COMPLETED
+user_123,2024-01-15,O+,450,City Blood Center,Atlanta,COMPLETED
+user_123,2024-04-15,O+,450,Metro Blood Bank,Marietta,DEFERRED
+user_123,2024-07-15,O+,450,Community Hospital,Savannah,COMPLETED
+user_123,2024-10-15,O+,450,Downtown Clinic,Decatur,CANCELLED
+user_123,2025-01-15,O+,450,LifeCare Hospital,Columbus,COMPLETED
+user_123,2025-04-15,O+,450,City Blood Center,Atlanta,COMPLETED
+user_123,2025-07-15,O+,450,Red Cross Center,Riverdale,COMPLETED
+user_123,2025-10-15,O+,450,Community Hospital,Macon,DEFERRED

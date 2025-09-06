@@ -1,0 +1,8 @@
+2025-08-22 | System | Server maintenance tonight at 11 PM. Please save your work before that time.
+2025-08-23 | Events | Blood donation camp this Friday at 10 AM at City Hospital.
+2025-08-24 | Reminder | Update your donor profile with the latest contact details.
+2025-08-25 | Alert | High demand for O+ blood donors this week. Please register if eligible.
+2025-08-26 | System | Application update will be rolled out tomorrow at 9 AM. Expect brief downtime.
+2025-08-27 | Events | Awareness seminar on blood donation at Green Park Hall, 3 PM.
+2025-08-28 | Info | Thank you donors! Over 200 pints collected this month.
+2025-08-29 | Reminder | Your last donation was 3 months ago. You are eligible to donate again.

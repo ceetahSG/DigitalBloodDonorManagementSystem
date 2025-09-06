@@ -1,0 +1,14 @@
+===== BLOOD DONATION REPORT =====
+
+Total Registered Donors : 96
+Total Blood Requests    : 9
+
+Donor Count by Blood Group:
+  A+(ve) : 11
+  B-(ve) : 8
+  A-(ve) : 6
+  B+(ve) : 13
+  AB+(ve) : 12
+  O-(ve) : 12
+  AB-(ve) : 8
+  O+(ve) : 26

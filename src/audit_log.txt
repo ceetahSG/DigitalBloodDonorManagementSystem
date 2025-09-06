@@ -1,0 +1,3 @@
+2025-08-22 | Admin | Deleted donor #42 (ID: 1021)
+2025-08-22 | User  | Logged in (ID: 01880804038)
+2025-08-23 | Staff | Approved blood request BR-9932
